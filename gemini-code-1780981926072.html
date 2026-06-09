@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김미래 | 포트폴리오</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap');
+        body { font-family: 'Pretendard', sans-serif; }
+        .page { display: none; }
+        .page.active { display: block; animation: fadeIn 0.5s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col">
+
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-indigo-600 tracking-tight">KIM MIRAE</a>
+            <div class="flex space-x-1 sm:space-x-4" id="nav-links">
+                <button data-target="profile" class="nav-btn px-4 py-2 rounded-full text-sm font-semibold transition text-indigo-600 bg-indigo-50">프로필</button>
+                <button data-target="roadmap" class="nav-btn px-4 py-2 rounded-full text-sm font-semibold transition text-gray-500 hover:text-indigo-600">로드맵</button>
+                <button data-target="projects" class="nav-btn px-4 py-2 rounded-full text-sm font-semibold transition text-gray-500 hover:text-indigo-600">프로젝트</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-5xl w-full mx-auto px-6 py-12">
+        
+        <section id="profile" class="page active space-y-12">
+            <div class="flex flex-col md:flex-row gap-12 items-center bg-white p-8 rounded-3xl shadow-sm border border-gray-100">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden shadow-md flex-shrink-0">
+                    <img src="kim-mirae.png" alt="김미래 프로필" class="w-full h-full object-cover">
+                </div>
+                <div class="space-y-6 w-full">
+                    <div class="space-y-2">
+                        <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full">AI 활용 마케터 & 스마트 오피스 전문가</span>
+                        <h1 class="text-4xl font-bold tracking-tight text-gray-900">김미래 <span class="text-xl font-normal text-gray-500">(27세)</span></h1>
+                        <p class="text-xl font-medium text-indigo-600">"데이터로 읽고, AI로 실행하는 하이브리드 인재"</p>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        최신 AI 툴과 오피스 자동화 기술을 융합하여 업무 효율성을 극대화하고, 데이터 기반의 인사이트를 통해 시장의 변화를 리드하는 마케팅 솔루션을 제시합니다.
+                    </p>
+                    <div class="flex gap-4 text-gray-500 text-sm">
+                        <span><i class="fa-regular fa-envelope mr-2"></i>mirae@example.com</span>
+                        <span><i class="fa-brands fa-github mr-2"></i>github.com/mirae</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 space-y-6">
+                <h3 class="text-xl font-bold text-gray-900"><i class="fa-solid fa-bolt text-indigo-500 mr-2"></i>보유 기술 (Skills)</h3>
+                <div class="space-y-5">
+                    <div>
+                        <div class="flex justify-between mb-1 text-sm font-semibold text-gray-700">
+                            <span>AI 활용 능력 <span class="text-xs font-normal text-gray-400">(Gemini, ChatGPT, Copilot)</span></span>
+                            <span>95%</span>
+                        </div>
+                        <div class="w-full bg-gray-100 h-3 rounded-full overflow-hidden">
+                            <div class="skill-bar bg-indigo-600 h-full rounded-full transition-all duration-1000 w-[95%]"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-1 text-sm font-semibold text-gray-700">
+                            <span>Office 자동화 <span class="text-xs font-normal text-gray-400">(Excel, PowerPoint)</span></span>
+                            <span>90%</span>
+                        </div>
+                        <div class="w-full bg-gray-100 h-3 rounded-full overflow-hidden">
+                            <div class="skill-bar bg-indigo-600 h-full rounded-full transition-all duration-1000 w-[90%]"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-1 text-sm font-semibold text-gray-700">
+                            <span>데이터 분석 <span class="text-xs font-normal text-gray-400">(Python, Tableau)</span></span>
+                            <span>80%</span>
+                        </div>
+                        <div class="w-full bg-gray-100 h-3 rounded-full overflow-hidden">
+                            <div class="skill-bar bg-indigo-600 h-full rounded-full transition-all duration-1000 w-[80%]"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="roadmap" class="page space-y-8">
+            <div class="text-center max-w-xl mx-auto space-y-2">
+                <h2 class="text-3xl font-bold text-gray-900">경력 및 활동 로드맵</h2>
+                <p class="text-gray-500">지속적인 도전과 AX(AI 전환) 중심의 성장 기록입니다.</p>
+            </div>
+            
+            <div class="relative border-l border-gray-200 ml-4 md:ml-32 mt-12 space-y-12 pb-4">
+                <div class="relative pl-8">
+                    <span class="absolute -left-3.5 top-1.5 bg-indigo-600 w-7 h-7 rounded-full flex items-center justify-center text-white text-xs shadow">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </span>
+                    <span class="text-sm font-bold text-indigo-600">2025.03 ~ 2026.02</span>
+                    <h3 class="text-xl font-bold text-gray-900 mt-1">OO 기업 AI 도입 인턴</h3>
+                    <p class="text-gray-600 mt-2 leading-relaxed">
+                        사내 워크플로우 자동화 프로세스 구축에 기여했습니다. 생성형 AI 비서 및 RPA 솔루션을 결합하여 반복적인 문서 작업 행태를 혁신했습니다.
+                    </p>
+                </div>
+                <div class="relative pl-8">
+                    <span class="absolute -left-3.5 top-1.5 bg-indigo-500 w-7 h-7 rounded-full flex items-center justify-center text-white text-xs shadow">
+                        <i class="fa-solid fa-trophy"></i>
+                    </span>
+                    <span class="text-sm font-bold text-indigo-500">2024.08</span>
+                    <h3 class="text-xl font-bold text-gray-900 mt-1">제1회 AX(AI 전환) 공모전 최우수상 수상</h3>
+                    <p class="text-gray-600 mt-2 leading-relaxed">
+                        전통 비즈니스 모델에 생성형 AI 기술을 결합하여 디지털 전환(AX) 리팩토링 시나리오를 기획 및 검증하여 독창성과 실현 가능성을 인정받았습니다.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="page space-y-8">
+            <div class="text-center max-w-xl mx-auto space-y-2">
+                <h2 class="text-3xl font-bold text-gray-900">핵심 프로젝트</h2>
+                <p class="text-gray-500">기획부터 분석, 자동화까지 직접 수행한 성과 중심 프로젝트 리스트입니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                <div class="bg-white rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-pink-50 rounded-2xl flex items-center justify-center text-pink-500 text-xl font-bold">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-pink-500 tracking-wider uppercase">Marketing</span>
+                            <h3 class="text-lg font-bold text-gray-900 mt-1">AI 활용 개인화 타겟 광고 캠페인</h3>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed">LLM 기반 고객 페르소나 분석 기법을 적용하여 정교한 오디언스 타겟팅 및 광고 카피라이팅 자동 배치 실험을 진행했습니다.</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-50">
+                        <span class="text-sm font-semibold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">성과: 클릭률(CTR) 20% 상승</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-green-50 rounded-2xl flex items-center justify-center text-green-500 text-xl font-bold">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-green-500 tracking-wider uppercase">Automation</span>
+                            <h3 class="text-lg font-bold text-gray-900 mt-1">Python 기반 보고서 자동 생성 봇 개발</h3>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed">매주 소요되던 마케팅 지표 취합 및 정제 작업을 자동화하기 위해 파이썬 스크립트와 슬랙 API 연동 자동 리포트 파이프라인을 구축했습니다.</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-50">
+                        <span class="text-sm font-semibold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">성과: 업무 시간 50% 단축</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-500 text-xl font-bold">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-blue-500 tracking-wider uppercase">Analysis</span>
+                            <h3 class="text-lg font-bold text-gray-900 mt-1">KOSPI 시황 데이터 시각화 대시보드</h3>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed">금융 오픈 API를 수집, 적재하여 거시 경제 지표 변동성과 KOSPI 주요 종목의 상관관계를 한눈에 모니터링할 수 있는 대시보드를 커스텀 디자인했습니다.</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-50">
+                        <span class="text-sm font-semibold text-gray-500 bg-gray-50 px-3 py-1 rounded-full">Tableau / Python 활용</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-gray-100 py-6 bg-white text-center text-xs text-gray-400">
+        &copy; 2026 Kim Mirae. Powered by Vibe Coding.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navButtons = document.querySelectorAll('.nav-btn');
+            const pages = document.querySelectorAll('.page');
+
+            navButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const targetId = button.getAttribute('data-target');
+
+                    // 1. 활성화 탭 스타일 변경
+                    navButtons.forEach(btn => {
+                        btn.classList.remove('text-indigo-600', 'bg-indigo-50');
+                        btn.classList.add('text-gray-500');
+                    });
+                    button.classList.remove('text-gray-500');
+                    button.classList.add('text-indigo-600', 'bg-indigo-50');
+
+                    // 2. 페이지 전환 효과
+                    pages.forEach(page => {
+                        page.classList.remove('active');
+                        if (page.id === targetId) {
+                            page.classList.add('active');
+                        }
+                    });
+
+                    // 3. 스킬 바 애니메이션 재실행 트리거 (프로필 탭 클릭 시 다시 차오름)
+                    if (targetId === 'profile') {
+                        const skillBars = document.querySelectorAll('.skill-bar');
+                        skillBars.forEach(bar => {
+                            const width = bar.style.width;
+                            bar.style.width = '0%';
+                            setTimeout(() => { bar.style.width = width; }, 50);
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
